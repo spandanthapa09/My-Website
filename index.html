@@ -1,7 +1,52 @@
-<button onclick="showMessage()">Click Me</button>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SocialBook Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-<script>
-function showMessage() {
-    alert("Hello! Welcome to my website 🎉");
-}
-</script>
+<body>
+
+  <div class="container">
+    <div class="logo">SocialBook</div>
+    <p class="subtitle">Connect with friends and the world around you.</p>
+
+    <div class="login-box">
+      <form id="loginForm">
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Email address"
+          required
+        >
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Password"
+          required
+        >
+
+        <button type="submit">Log In</button>
+
+        <a href="#">Forgot password?</a>
+
+        <hr>
+
+        <button type="button" class="create">
+          Create New Account
+        </button>
+
+      </form>
+
+      <div id="message"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
